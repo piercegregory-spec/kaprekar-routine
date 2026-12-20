@@ -1,6 +1,6 @@
 # The Kaprekar routine
 
-[Download the narrated film (MP4)](https://github.com/piercegregory-spec/kaprekar-routine/raw/refs/heads/main/media/kaprekar-routine.mp4) · [Open the notebook](../kaprekar_notebook.ipynb) · [Download the offline notes](https://github.com/piercegregory-spec/kaprekar-routine/raw/refs/heads/main/docs/kaprekar.html)
+[Download the narrated film (MP4)](https://github.com/piercegregory-spec/kaprekar-routine/raw/refs/heads/main/media/kaprekar-routine.mp4) · [Open the notebook](../kaprekar_notebook_exhaustive.ipynb) · [Download the offline notes](https://github.com/piercegregory-spec/kaprekar-routine/raw/refs/heads/main/docs/kaprekar.html)
 
 ## Why play this game?
 
@@ -14,7 +14,7 @@ His title *Another Solitaire Game* makes the appeal clear. One player, armed wit
 
 ## What the film counts
 
-The starting value is step zero. Keep the same number of places after every subtraction, as in `kaprekar_notebook.ipynb`. The distinction matters. If 100 becomes 99, then 99 − 99 gives zero. If it becomes 099, the next subtraction is 990 − 099 = 891 and the path reaches 495. [Wolfram MathWorld](https://mathworld.wolfram.com/KaprekarRoutine.html) explains both conventions. [Grokipedia](https://grokipedia.com/page/Kaprekar%27s_routine) introduces the game and its four-digit limit.
+The starting value is step zero. Keep the same number of places after every subtraction, as in `kaprekar_notebook_exhaustive.ipynb`. The distinction matters. If 100 becomes 99, then 99 − 99 gives zero. If it becomes 099, the next subtraction is 990 − 099 = 891 and the path reaches 495. [Wolfram MathWorld](https://mathworld.wolfram.com/KaprekarRoutine.html) explains both conventions. [Grokipedia](https://grokipedia.com/page/Kaprekar%27s_routine) introduces the game and its four-digit limit.
 
 The film’s grid runs from 0000 to 9999, reading left to right across 100 rows. Ten strings of identical digits give zero. Of the other 9,990, one already equals 6174 and 2,184 take all seven moves.
 

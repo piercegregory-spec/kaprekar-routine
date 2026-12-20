@@ -6,7 +6,7 @@ Why do four decimal digits lead to **6174**, while two digits can keep cycling t
 
 - **[Download the narrated video (MP4, 3 min 58 sec, 19.7 MB)](https://github.com/piercegregory-spec/kaprekar-routine/raw/refs/heads/main/media/kaprekar-routine.mp4)**. Michael, an American English AI voice, guides you through animated subtractions and repeating cycles from two to twelve digits. The explanations stay on screen, with quiet instrumental music under the narration. Use the 21 chapter markers to jump to a digit length or number base.
 - **[Read the historical notes and worked calculations](docs/kaprekar.md)**. Learn how D. R. Kaprekar presented his puzzle, then expand any of the 24 examples to see every subtraction up to the first repeat. You can also [download the offline HTML edition](https://github.com/piercegregory-spec/kaprekar-routine/raw/refs/heads/main/docs/kaprekar.html).
-- **[Open the Jupyter notebook](kaprekar_notebook.ipynb)** to test your own numbers. See [Running it](#running-it) for instructions.
+- **[Open the Jupyter notebook](kaprekar_notebook_exhaustive.ipynb)** to test your own numbers. See [Running it](#running-it) for instructions.
 
 ## The routine
 
@@ -30,9 +30,9 @@ In 1949, D. R. Kaprekar announced that every four-digit decimal start with at le
 5. **Binary:** enter a base-10 number. It is converted to binary and the routine runs on its bits. One subtraction suffices to reach a fixed point. For mixed bits, the counts of 1s and 0s either stay the same or swap, giving the same difference on the next step.
 6. **Hexadecimal:** enter a base-10 number (or hex with a `0x` prefix). It is converted to base 16 and the routine runs on its hex digits. Three hex digits have their own constant, `7F8` (= 2040), the base-16 counterpart of 495. Other widths can produce longer cycles.
 
-### The exhaustive census (`kaprekar_notebook_exhaustive.ipynb`)
+### The exhaustive census
 
-`kaprekar_notebook_exhaustive.ipynb` is the same notebook with one extra section, placed after the digit-count sampling. Instead of sampling, it finds **exactly** what share of all starts ends at each constant or cycle, for every width from 2 to 10 digits.
+After the digit-count sampling, the notebook has an exhaustive census. Instead of sampling, it finds **exactly** what share of all starts ends at each constant or cycle, for every width from 2 to 10 digits.
 
 The routine depends only on which digits a number has, not their order, so it is enough to run one number for each set of digits and weight the result by how many numbers share that set. At 10 digits that is 92,378 runs instead of ten billion. Cycles are written starting from their smallest member, so the same loop is not counted twice. The whole census takes about 10 seconds. The 5- and 6-digit results were checked against a run of every single number.
 
@@ -60,4 +60,4 @@ The `.txt` files in this folder are example runs.
 
 ## Running it
 
-Open `kaprekar_notebook.ipynb` in Jupyter, JupyterLab, VS Code or Google Colab and run the cells from the top. It needs only Python 3 and IPython, with no other packages. Set `DELAY = 0` in an interactive cell to see a run all at once instead of step by step.
+Open `kaprekar_notebook_exhaustive.ipynb` in Jupyter, JupyterLab, VS Code or Google Colab and run the cells from the top. It needs only Python 3 and IPython, with no other packages. Set `DELAY = 0` in an interactive cell to see a run all at once instead of step by step.
