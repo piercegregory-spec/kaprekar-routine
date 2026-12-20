@@ -1,6 +1,6 @@
 # The Kaprekar routine
 
-[Download the film (MP4)](https://github.com/piercegregory-spec/kaprekar-routine/raw/refs/heads/main/media/kaprekar-routine.mp4) 路 [Open the notebook](../kaprekar_notebook.ipynb) 路 [Download the offline notes](https://github.com/piercegregory-spec/kaprekar-routine/raw/refs/heads/main/docs/kaprekar.html)
+[Download the narrated film (MP4)](https://github.com/piercegregory-spec/kaprekar-routine/raw/refs/heads/main/media/kaprekar-routine.mp4) 路 [Open the notebook](../kaprekar_notebook.ipynb) 路 [Download the offline notes](https://github.com/piercegregory-spec/kaprekar-routine/raw/refs/heads/main/docs/kaprekar.html)
 
 ## Why play this game?
 
@@ -466,4 +466,4 @@ In hexadecimal, A through F are digits with values 10 through 15. The notebook鈥
 
 ---
 
-The film uses on-screen explanations, original instrumental music and AI-generated illustrations of period settings. The illustrations are imaginative reconstructions. All digits, paths and diagrams were drawn from calculated values.
+The film uses Kokoro鈥檚 Michael voice for AI-generated narration in American English. On-screen explanations accompany the calculations, and original instrumental music plays quietly beneath the voice. AI-generated illustrations show period settings. The illustrations are imaginative reconstructions. All digits, paths and diagrams were drawn from calculated values.
