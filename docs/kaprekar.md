@@ -466,4 +466,4 @@ In hexadecimal, A through F are digits with values 10 through 15. The notebookâ€
 
 ---
 
-The film uses a synthetic English voice, original synthesized music and AI-generated illustrations of period settings. The illustrations are imaginative reconstructions. All digits, paths and diagrams were drawn from calculated values.
+The film uses on-screen explanations, original instrumental music and AI-generated illustrations of period settings. The illustrations are imaginative reconstructions. All digits, paths and diagrams were drawn from calculated values.

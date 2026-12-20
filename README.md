@@ -4,7 +4,7 @@ Why do four decimal digits lead to **6174**, while two digits can keep cycling t
 
 ## Watch, read or try it
 
-- **[Download the video (MP4, 3 min 58 sec, 18 MB)](https://github.com/piercegregory-spec/kaprekar-routine/raw/refs/heads/main/media/kaprekar-routine.mp4)**. Follow animated subtractions and repeating cycles from two to twelve digits. The film includes narration, selectable English captions and chapter markers.
+- **[Download the video (MP4, 3 min 58 sec, 19 MB)](https://github.com/piercegregory-spec/kaprekar-routine/raw/refs/heads/main/media/kaprekar-routine.mp4)**. Follow animated subtractions and repeating cycles from two to twelve digits. The film pairs on-screen explanations with instrumental music and has no spoken narration. Use the chapter markers to jump to a particular digit length or base.
 - **[Read the historical notes and worked calculations](docs/kaprekar.md)**. Learn how D. R. Kaprekar presented his puzzle, then expand any of the 24 examples to see every subtraction up to the first repeat. You can also [download the offline HTML edition](https://github.com/piercegregory-spec/kaprekar-routine/raw/refs/heads/main/docs/kaprekar.html).
 - **[Open the Jupyter notebook](kaprekar_notebook.ipynb)** to test your own numbers. See [Running it](#running-it) for instructions.
 
