@@ -1,0 +1,18 @@
+Kaprekar's routine for 123456789123 (12 digits, base 10)
+============================================================
+Process: arrange the digits largest-first and smallest-first, subtract the
+smaller from the larger, and keep 12 digits (padding with leading
+zeros). Repeat on the difference until a value appears a second time.
+All numbers are written and computed in base 10.
+
+start  123456789123
+step 1  987654332211 - 112233456789 = 875420875422
+step 2  887755442220 - 022244557788 = 865510884432
+step 3  888655443210 - 012344556888 = 876310886322
+step 4  888766332210 - 012233667888 = 876532664322  *
+step 5  876665433222 - 222334566678 = 654330866544  *
+step 6  866655444330 - 033444556668 = 833210887662  *
+step 7  888766332210 - 012233667888 = 876532664322  *
+
+Result: 7 steps. 876532664322 first appeared at step 4; cycle of length 3: 876532664322 -> 654330866544 -> 833210887662 -> ...
+(* marks values in the repeating part)

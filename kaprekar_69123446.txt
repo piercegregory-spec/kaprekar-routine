@@ -1,0 +1,26 @@
+Kaprekar's routine for 69123446 (8 digits, base 10)
+============================================================
+Process: arrange the digits largest-first and smallest-first, subtract the
+smaller from the larger, and keep 8 digits (padding with leading
+zeros). Repeat on the difference until a value appears a second time.
+All numbers are written and computed in base 10.
+
+start   69123446
+step  1  96644321 - 12344669 = 84299652
+step  2  99865422 - 22456899 = 77408523
+step  3  87754320 - 02345778 = 85408542
+step  4  88554420 - 02445588 = 86108832
+step  5  88863210 - 01236888 = 87626322
+step  6  87663222 - 22236678 = 65426544
+step  7  66554442 - 24445566 = 42108876
+step  8  88764210 - 01246788 = 87517422
+step  9  87754221 - 12245778 = 75508443
+step 10  87554430 - 03445578 = 84108852
+step 11  88854210 - 01245888 = 87608322
+step 12  88763220 - 02236788 = 86526432  *
+step 13  86654322 - 22345668 = 64308654  *
+step 14  86654430 - 03445668 = 83208762  *
+step 15  88763220 - 02236788 = 86526432  *
+
+Result: 15 steps. 86526432 first appeared at step 12; cycle of length 3: 86526432 -> 64308654 -> 83208762 -> ...
+(* marks values in the repeating part)

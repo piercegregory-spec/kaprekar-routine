@@ -1,0 +1,15 @@
+Kaprekar's routine for 876612219876 (12 digits, base 10)
+============================================================
+Process: arrange the digits largest-first and smallest-first, subtract the
+smaller from the larger, and keep 12 digits (padding with leading
+zeros). Repeat on the difference until a value appears a second time.
+All numbers are written and computed in base 10.
+
+start  876612219876
+step 1  988776662211 - 112266677889 = 876509984322
+step 2  998876543220 - 022345678899 = 976530864321
+step 3  987665433210 - 012334566789 = 975330866421  *
+step 4  987665433210 - 012334566789 = 975330866421  *
+
+Result: 4 steps. 975330866421 first appeared at step 3; fixed point 975330866421 (it maps to itself)
+(* marks values in the repeating part)

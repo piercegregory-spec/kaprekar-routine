@@ -1,0 +1,16 @@
+Kaprekar's routine for 1987 in hexadecimal: 7C3 (3 hex digits, base 16)
+============================================================
+Process: 1987 (base 10) is written in base 16 (digits 0-9, A-F with
+A = 10 ... F = 15). Arrange its hex digits largest-first and
+smallest-first, subtract the smaller from the larger, and keep
+3 hex digits (padding with leading zeros). Repeat on the difference
+until a value appears a second time. All arithmetic is done in base 16;
+the base-10 value of each result is shown in parentheses.
+
+start  7C3  (1987)
+step 1  C73 - 37C = 8F7  (2295)
+step 2  F87 - 78F = 7F8  (2040)  *
+step 3  F87 - 78F = 7F8  (2040)  *
+
+Result: 3 steps. 7F8 first appeared at step 2; fixed point 7F8 = 2040 (it maps to itself)
+(* marks values in the repeating part)

@@ -1,0 +1,26 @@
+Kaprekar's routine for 1986326909 in hexadecimal: 7664F17D (8 hex digits, base 16)
+============================================================
+Process: 1986326909 (base 10) is written in base 16 (digits 0-9, A-F with
+A = 10 ... F = 15). Arrange its hex digits largest-first and
+smallest-first, subtract the smaller from the larger, and keep
+8 hex digits (padding with leading zeros). Repeat on the difference
+until a value appears a second time. All arithmetic is done in base 16;
+the base-10 value of each result is shown in parentheses.
+
+start   7664F17D  (1986326909)
+step  1  FD776641 - 146677DF = E910EE62  (3910200930)
+step  2  EEE96210 - 01269EEE = EDC2C322  (3988964130)
+step  3  EDCC3222 - 2223CCDE = CBA86544  (3416810820)
+step  4  CBA86544 - 44568ABC = 8751DA88  (2270288520)
+step  5  DA888751 - 157888AD = C50FFEA4  (3306159780)
+step  6  FFECA540 - 045ACEFF = FB91D641  (4220638785)
+step  7  FDB96411 - 11469BDF = EC72C832  (3966945330)
+step  8  ECC87322 - 22378CCE = CA90E654  (3398493780)
+step  9  ECA96540 - 04569ACE = E852CA72  (3897739890)  *
+step 10  ECA87522 - 22578ACE = CA50EA54  (3394300500)  *
+step 11  ECAA5540 - 0455AACE = E854AA72  (3897862770)  *
+step 12  EAA87542 - 24578AAE = C650EA94  (3327191700)  *
+step 13  ECA96540 - 04569ACE = E852CA72  (3897739890)  *
+
+Result: 13 steps. E852CA72 first appeared at step 9; cycle of length 4: E852CA72 -> CA50EA54 -> E854AA72 -> C650EA94 -> ...
+(* marks values in the repeating part)

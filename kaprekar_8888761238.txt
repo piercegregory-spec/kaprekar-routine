@@ -1,0 +1,25 @@
+Kaprekar's routine for 8888761238 (10 digits, base 10)
+============================================================
+Process: arrange the digits largest-first and smallest-first, subtract the
+smaller from the larger, and keep 10 digits (padding with leading
+zeros). Repeat on the difference until a value appears a second time.
+All numbers are written and computed in base 10.
+
+start   8888761238
+step  1  8888876321 - 1236788888 = 7652087433
+step  2  8776543320 - 0233456778 = 8543086542
+step  3  8865544320 - 0234455688 = 8631088632
+step  4  8886633210 - 0123366888 = 8763266322
+step  5  8766633222 - 2223366678 = 6543266544
+step  6  6665544432 - 2344455666 = 4321088766
+step  7  8876643210 - 0123466788 = 8753176422
+step  8  8776543221 - 1223456778 = 7553086443
+step  9  8765544330 - 0334455678 = 8431088652
+step 10  8886543210 - 0123456888 = 8763086322
+step 11  8876633220 - 0223366788 = 8653266432  *
+step 12  8666543322 - 2233456668 = 6433086654  *
+step 13  8666544330 - 0334456668 = 8332087662  *
+step 14  8876633220 - 0223366788 = 8653266432  *
+
+Result: 14 steps. 8653266432 first appeared at step 11; cycle of length 3: 8653266432 -> 6433086654 -> 8332087662 -> ...
+(* marks values in the repeating part)

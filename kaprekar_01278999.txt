@@ -1,0 +1,21 @@
+Kaprekar's routine for 01278999 (8 digits, base 10)
+============================================================
+Process: arrange the digits largest-first and smallest-first, subtract the
+smaller from the larger, and keep 8 digits (padding with leading
+zeros). Repeat on the difference until a value appears a second time.
+All numbers are written and computed in base 10.
+
+start   01278999
+step  1  99987210 - 01278999 = 98708211
+step  2  98872110 - 01127889 = 97744221
+step  3  97744221 - 12244779 = 85499442
+step  4  99854442 - 24445899 = 75408543
+step  5  87554430 - 03445578 = 84108852
+step  6  88854210 - 01245888 = 87608322
+step  7  88763220 - 02236788 = 86526432  *
+step  8  86654322 - 22345668 = 64308654  *
+step  9  86654430 - 03445668 = 83208762  *
+step 10  88763220 - 02236788 = 86526432  *
+
+Result: 10 steps. 86526432 first appeared at step 7; cycle of length 3: 86526432 -> 64308654 -> 83208762 -> ...
+(* marks values in the repeating part)

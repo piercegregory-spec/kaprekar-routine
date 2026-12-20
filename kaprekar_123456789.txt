@@ -1,0 +1,13 @@
+Kaprekar's routine for 123456789 (9 digits, base 10)
+============================================================
+Process: arrange the digits largest-first and smallest-first, subtract the
+smaller from the larger, and keep 9 digits (padding with leading
+zeros). Repeat on the difference until a value appears a second time.
+All numbers are written and computed in base 10.
+
+start  123456789
+step 1  987654321 - 123456789 = 864197532  *
+step 2  987654321 - 123456789 = 864197532  *
+
+Result: 2 steps. 864197532 first appeared at step 1; fixed point 864197532 (it maps to itself)
+(* marks values in the repeating part)

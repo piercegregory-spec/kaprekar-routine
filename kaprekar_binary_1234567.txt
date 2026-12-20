@@ -1,0 +1,14 @@
+Kaprekar's routine for 1234567 in binary: 100101101011010000111 (21 bits, base 2)
+============================================================
+Process: 1234567 (base 10) is written in base 2. Arrange its bits largest-first
+and smallest-first, subtract the smaller from the larger, and keep
+21 bits (padding with leading zeros). Repeat on the difference until
+a value appears a second time. All arithmetic is done in base 2; the
+base-10 value of each result is shown in parentheses.
+
+start  100101101011010000111  (1234567)
+step 1  111111111110000000000 - 000000000011111111111 = 111111111010000000001  (2094081)  *
+step 2  111111111110000000000 - 000000000011111111111 = 111111111010000000001  (2094081)  *
+
+Result: 2 steps. 111111111010000000001 first appeared at step 1; fixed point 111111111010000000001 = 2094081 (it maps to itself)
+(* marks values in the repeating part)

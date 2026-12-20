@@ -1,0 +1,25 @@
+Kaprekar's routine for 1234567 (7 digits, base 10)
+============================================================
+Process: arrange the digits largest-first and smallest-first, subtract the
+smaller from the larger, and keep 7 digits (padding with leading
+zeros). Repeat on the difference until a value appears a second time.
+All numbers are written and computed in base 10.
+
+start   1234567
+step  1  7654321 - 1234567 = 6419754
+step  2  9765441 - 1445679 = 8319762
+step  3  9876321 - 1236789 = 8639532
+step  4  9865332 - 2335689 = 7529643
+step  5  9765432 - 2345679 = 7419753
+step  6  9775431 - 1345779 = 8429652  *
+step  7  9865422 - 2245689 = 7619733  *
+step  8  9776331 - 1336779 = 8439552  *
+step  9  9855432 - 2345589 = 7509843  *
+step 10  9875430 - 0345789 = 9529641  *
+step 11  9965421 - 1245699 = 8719722  *
+step 12  9877221 - 1227789 = 8649432  *
+step 13  9864432 - 2344689 = 7519743  *
+step 14  9775431 - 1345779 = 8429652  *
+
+Result: 14 steps. 8429652 first appeared at step 6; cycle of length 8: 8429652 -> 7619733 -> 8439552 -> 7509843 -> 9529641 -> 8719722 -> 8649432 -> 7519743 -> ...
+(* marks values in the repeating part)

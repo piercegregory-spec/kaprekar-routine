@@ -1,0 +1,44 @@
+Kaprekar's routine for 9877877 in hexadecimal: 96B975 (6 hex digits, base 16)
+============================================================
+Process: 9877877 (base 10) is written in base 16 (digits 0-9, A-F with
+A = 10 ... F = 15). Arrange its hex digits largest-first and
+smallest-first, subtract the smaller from the larger, and keep
+6 hex digits (padding with leading zeros). Repeat on the difference
+until a value appears a second time. All arithmetic is done in base 16;
+the base-10 value of each result is shown in parentheses.
+
+start   96B975  (9877877)
+step  1  B99765 - 56799B = 631DCA  (6495690)
+step  2  DCA631 - 136ACD = C93B64  (13187940)
+step  3  CB9643 - 3469BC = 972C87  (9907335)
+step  4  C98772 - 27789C = A20ED6  (10620630)
+step  5  EDA620 - 026ADE = EB3B42  (15416130)
+step  6  EBB432 - 234BBE = C86874  (13133940)
+step  7  C88764 - 46788C = 820ED8  (8523480)
+step  8  ED8820 - 0288DE = EAFF42  (15400770)
+step  9  FFEA42 - 24AEFF = DB3B43  (14367555)
+step 10  DBB433 - 334BBD = A86876  (11036790)
+step 11  A88766 - 66788A = 420EDC  (4329180)
+step 12  EDC420 - 024CDE = EB7742  (15431490)
+step 13  EB7742 - 2477BE = C6FF84  (13041540)
+step 14  FFC864 - 468CFF = B93B65  (12139365)
+step 15  BB9653 - 3569BB = 862C98  (8793240)
+step 16  C98862 - 26889C = A2FFC6  (10682310)
+step 17  FFCA62 - 26ACFF = D91D63  (14228835)
+step 18  DD9631 - 1369DD = CA2C54  (13249620)
+step 19  CCA542 - 245ACC = A84A76  (11029110)
+step 20  AA8764 - 4678AA = 640EBA  (6557370)
+step 21  EBA640 - 046ABE = E73B82  (15154050)
+step 22  EB8732 - 2378BE = C80E74  (13110900)
+step 23  EC8740 - 0478CE = E80E72  (15208050)
+step 24  EE8720 - 0278EE = EC0E32  (15470130)
+step 25  EEC320 - 023CEE = EC8632  (15500850)
+step 26  EC8632 - 2368CE = C91D64  (13180260)  *
+step 27  DC9641 - 1469CD = C82C74  (13118580)  *
+step 28  CC8742 - 2478CC = A80E76  (11013750)  *
+step 29  EA8760 - 0678AE = E40EB2  (14945970)  *
+step 30  EEB420 - 024BEE = EC6832  (15493170)  *
+step 31  EC8632 - 2368CE = C91D64  (13180260)  *
+
+Result: 31 steps. C91D64 first appeared at step 26; cycle of length 5: C91D64 -> C82C74 -> A80E76 -> E40EB2 -> EC6832 -> ...
+(* marks values in the repeating part)

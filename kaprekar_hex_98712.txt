@@ -1,0 +1,16 @@
+Kaprekar's routine for 98712 in hexadecimal: 18198 (5 hex digits, base 16)
+============================================================
+Process: 98712 (base 10) is written in base 16 (digits 0-9, A-F with
+A = 10 ... F = 15). Arrange its hex digits largest-first and
+smallest-first, subtract the smaller from the larger, and keep
+5 hex digits (padding with leading zeros). Repeat on the difference
+until a value appears a second time. All arithmetic is done in base 16;
+the base-10 value of each result is shown in parentheses.
+
+start  18198  (98712)
+step 1  98811 - 11889 = 86F88  (552840)  *
+step 2  F8886 - 6888F = 8FFF7  (589815)  *
+step 3  FFF87 - 78FFF = 86F88  (552840)  *
+
+Result: 3 steps. 86F88 first appeared at step 1; cycle of length 2: 86F88 -> 8FFF7 -> ...
+(* marks values in the repeating part)
